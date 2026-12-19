@@ -12,7 +12,7 @@
 - **ほかの作成者のフォルダは変えない**（読んで参考にするのはよい）。
 
 ### 作り方
-1. 新しいキャラは雛形をコピーする：`cp characters/_template.html characters/<作成者>/<id>.html`（id も英小文字・数字・`-`・`_`）。似たキャラがあればそれを元にしてもよい。
+1. 新しいキャラは雛形をコピーする：`cp characters/_template.html characters/<作成者>/<id>.html`（id も英小文字・数字・`-`・`_`）。似たキャラは作り方の参考にしてよいが、`maple/` と `26kindansai/` のキャラは改変したものを公開できない（CC BY-NC-ND 4.0、`characters/LICENSE.md`）ので、権利者の MAPLE 本人が作るとき以外はコピーして作り変えない。`maple/c24` は無断使用禁止（All Rights Reserved）なので、本人以外の依頼では使わない・まねない。
 2. `characters/<作成者>/characters.json`（`{ "author": "表示名", "characters": [{ "id", "feature", "wip": true }] }`）に足す。`feature` は「髪、服、…」の形で、最初の「、」までが名前になる。**作成者が「完成」と言うまで `"wip": true` のまま**にする。
 3. `makeChara()` の中を書き換えて作る。`<title>` と `<h1>`、`<p class="sub">` の説明もそのキャラに合わせる。
 4. 変えるたびに `node tools/check_chara.mjs characters/<作成者>` を通す（初回は `cd tools && npm install`）。エラーは直してから見せる。

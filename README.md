@@ -175,4 +175,7 @@ Wi-Fi につながった Dial は `/admin` に出てきます（画面下の「D
 
 ## ライセンス
 
-[MIT License](LICENSE)。コードもキャラ（`characters/`）も、改変・再配布・商用利用を含めて自由に使えます。再配布するときは LICENSE の著作権表示を残してください。
+- **コード**：[MIT License](LICENSE)。改変・再配布・商用利用を含めて自由に使えます。再配布するときは LICENSE の著作権表示を残してください。雛形 `characters/_template.html` とパーツ `characters/_parts.js` も MIT です。
+- **キャラ**（c24 以外の `characters/maple/` と `characters/26kindansai/`、それが写っている絵）：© 2026 MAPLE0212、[CC BY-NC-ND 4.0](characters/LICENSE.md)。名前を表示すれば、そのままの形で非営利に使えます。商用利用と、改変したものの公開には許可が必要です。
+- **`maple/c24`**（黒いマッシュルームヘアに丸メガネの子）：© 2026 MAPLE0212、All Rights Reserved。非営利でも、[許可なしの使用は一切できません](characters/LICENSE.md)。
+- ほかの作成者のキャラは、特に書いていなければ MIT License です。

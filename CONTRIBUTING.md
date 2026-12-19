@@ -29,7 +29,7 @@ cp characters/_template.html characters/alice/cat-ears.html
 ```
 
 - キャラの ID（ファイル名）も、英小文字・数字・`-`・`_` で 32 文字まで。フォルダの中で重ならなければ、ほかの人と同じ名前でもかまいません（オフィスの中では `alice/cat-ears` のように作成者付きで区別されます）。
-- 既存のキャラを元にしてもかまいません（ボブなら `maple/c02`、短髪の男の子なら `maple/c15`、お団子なら `maple/c06`、帽子なら `maple/c07`）。
+- 既存のキャラは作り方の参考にできます（ボブなら `maple/c02`、短髪の男の子なら `maple/c15`、お団子なら `maple/c06`、帽子なら `maple/c07`）。ただし `maple/` と `26kindansai/` のキャラは改変したものを公開できない決まり（[CC BY-NC-ND 4.0](characters/LICENSE.md)）なので、コピーして作り変えたものは Pull Request で送らないでください。`maple/c24` は、許可なしの使用・コピー・改変をすべて禁止しています。公開するキャラは雛形から作ります。
 
 ## 2. 一覧に足す
 
@@ -106,7 +106,7 @@ cp out/cat-ears_front.png ../characters/alice/
 - PR を送ると GitHub Actions がチェックを走らせ、変わったキャラの写真を撮ります（実行結果の Artifacts「character-shots」からダウンロードできます）。
 - 取り込む前に、管理者がキャラのコードを読んで確かめます。チェックは機械的なものなので、それだけで安全とは言えないためです。
 - キャラは自分で考えたものにしてください。他の人のイラストやキャラを、許可なくなぞったりまねたりしないでください。
-- 取り込んだキャラは、このリポジトリと同じ [MIT License](LICENSE) で公開されます（誰でも改変・再配布・商用利用できます）。
+- 送ってもらったキャラは [MIT License](LICENSE) で公開されます（誰でも改変・再配布・商用利用できます）。`maple/` と `26kindansai/` のキャラだけは別の条件です（[characters/LICENSE.md](characters/LICENSE.md)）。
 
 ## 公開しないで、自分のオフィスだけで使う
 
